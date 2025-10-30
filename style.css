@@ -144,3 +144,10 @@ audio {
   border-radius: 8px;
   background: rgba(94, 25, 190, 0.2);
 }
+html, body {
+  min-height: 100%;
+  height: auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
